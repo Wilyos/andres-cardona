@@ -99,10 +99,10 @@ sobreMi.onclick = () => {
 const vcardData = `
 BEGIN:VCARD
 VERSION:3.0
-FN:Sebastian Cano
+FN:Andrés Cardona
 ORG:Sistemas litográficos
-TEL;TYPE=CELL:+57 3132444781
-EMAIL:scano@sistemaslitograficos.com
+TEL;TYPE=CELL:
+EMAIL:
 END:VCARD
   `.trim();
 
